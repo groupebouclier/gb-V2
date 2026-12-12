@@ -1,0 +1,8 @@
+{
+  "name": "Remix Groupe Bouclier",
+  "description": "Plateforme de prévention et de lutte contre le harcèlement scolaire : séances clé en main de la PS à la 3e, formation des élèves ambassadeurs, présentations, ressources MPP \u0026 3PF et jeux pédagogiques.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
